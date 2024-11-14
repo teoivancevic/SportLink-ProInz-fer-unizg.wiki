@@ -1,5 +1,5 @@
 # [Programsko inženjerstvo ak.god 2024./2025](https://www.fer.unizg.hr/predmet/proinz)
-## Sveučilište u Zarebu
+## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i račuarstva
 # Sportlink
 * Grupa: <TG14.2>
