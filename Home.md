@@ -1,6 +1,6 @@
 # [Programsko inženjerstvo ak.god 2024./2025](https://www.fer.unizg.hr/predmet/proinz)
 ## Sveučilište u Zagrebu
-## Fakultet elektrotehnike i račuarstva
+## Fakultet elektrotehnike i računarstva
 # Sportlink
 * Grupa: <TG14.2>
 * Ime tima: CodeRunners
