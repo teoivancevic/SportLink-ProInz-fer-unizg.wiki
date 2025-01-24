@@ -140,3 +140,7 @@ Frontend |   | 35 | 10 |   | 5  |   |  
 
 
 # Ključni izazovi i rješenja
+- prije alfa predaje aplikacije, iskoristili smo sve dostupne besplatne resurse na Azureu. Azure je istovremeno imao internih problema koje su nam onemogućile da nadoplatimo dodatne resurse. Problem smo rješili cjelokupnom migracijom deploymenta na drugu pretplatu.
+- čest problem je bio nekonzistentnost - kad više ljudi radi na istoj stranici, pogotovo na vizualnim dijelovima događalo se da vizualni stilovi nisu isti. Taj smo problem riješili dodatnom zajedničkom razradom dizajna i međusobnim dogovorom.
+- za sastanke teško je bilo naći konstantan termin koji će odgovarati sedmero ljudi. Problem smo rješili imanjem jednog fiksnog termina, ali prilagodbom termina ovisno o potrebama.
+
