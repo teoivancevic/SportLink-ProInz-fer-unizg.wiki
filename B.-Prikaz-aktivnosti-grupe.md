@@ -33,6 +33,38 @@
 > * TODO: dodati Google login
 > * TODO: popraviti grešku kod osvježavanja trenutne stranice
 
+5. **sastanak**
+* Datum: 15. prosinca 2024.
+* Prisustvovali: V.Anić, B.Cvitanović, L.Cvitanović, F.Horvat, T.Ivančević, R.Jakaša, R.Zonjić
+* Teme sastanka: 
+> * TODO: popraviti obrasce uporabe
+> * TODO: popraviti google login i registraciju
+> * TODO: krenuti s izradom stranice za profil organizacije
+> * TODO: krenuti s izradom stranice za reviewove
+> * TODO: Popravit main deployment za produkciju
+
+6. **sastanak**
+* Datum: 11. siječnja 2025.
+* Prisustvovali: V.Anić, B.Cvitanović, L.Cvitanović, F.Horvat, T.Ivančević, R.Jakaša, R.Zonjić
+* Teme sastanka: 
+> * TODO: integration testovi za backend i frontend
+> * TODO: integracija google mapsa za prikaz lokacije u frontendu
+> * TODO: povezivanje backenda i frotenda za profil organizacije
+> * TODO: povezivanje reviewova
+> * TODO: update nakon Azure crasha
+
+7. **sastanak**
+* Datum: 17. siječnja 2025.
+* Prisustvovali: V.Anić, B.Cvitanović, L.Cvitanović, F.Horvat, T.Ivančević, R.Jakaša, R.Zonjić
+* Teme sastanka: 
+> * TODO: povezat frontend testove i github actions
+> * TODO: popravit deploymente na main
+> * TODO: povezivanje backenda i frotenda za pretrazivanje
+> * TODO: popravak grešaka kod povezvanja a profilu organizacije
+> * TODO: smisliti naslovnu stranicu
+> * TODO: dodati validaciju na frontendu
+
+
 # Plan rada
 # Tablica aktivnosti
 
