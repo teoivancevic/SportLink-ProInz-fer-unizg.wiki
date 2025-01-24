@@ -82,24 +82,24 @@ Opis ostalih zahtjeva |   |   | 1 |   |   |   | 0.5
 Arhitektura i dizajn sustava |   | 0.5 |   | 6 |   | 4 |  
 Baza podataka |  |   |   |   |   | 3 |  
 Dijagram razreda |   |   |   | 1 | 1  | 4 |  
-Dijagram stanja |   |   |   |   |   |   |  
-Dijagram aktivnosti |   |   |   |   |   |   |  
-Dijagram komponenti |   |   |   |   |   |   |  
-Korištene tehnologije i alati | 0.5 |   |   |   |   |   |  
-Ispitivanje programskog rješenja | 5 |   |   |   |   |   |  
-Dijagram razmještaja |   |   |   |   |   |   |  
-Upute za puštanje u pogon |  1 |   |   |   |  1 |   |  1
+Dijagram stanja |   |   |   |   |   |  2 |  
+Dijagram aktivnosti |   |   |   |  3 |   |   |  
+Dijagram komponenti |   | 0.5  |   |   |   |  2 |  
+Korištene tehnologije i alati | 0.5 |   |   | 5  |   |   |  
+Ispitivanje programskog rješenja | 5 | 4  | 5  | 25  |  5 | 10  | 4 
+Dijagram razmještaja |   |   |   |   |   |  2 |  
+Upute za puštanje u pogon |  1 |   |   |   |  2 |   | 
 Dnevnik sastajanja |   |   |   |  1 |  1 |   |  
-Zaključak i budući rad |   |   |   |   |   |   |  
+Zaključak i budući rad |  2 |   |   |   |   |   |  
 Popis literature |   |   |   |   |   |   |  
 Pravopis i čitljivost dokumentacije |   |   |   | 5 |   |   |  
-Dizajn stranice |   |   |   | 15 | 2  |   |  
+Dizajn stranice |   |   |   | 20 | 2  |   |  
 izrada baze podataka | 5  |   |   | 5  |   | 5 |  
 spajanje s bazom podataka |   |   |   |   |   | 2 |  
 izrada prezentacije | 2 |   |   |   | 2  |   |  
-DevOps | 45 |   |   |   | 5  |   |  
-Backend |   |   |   |   | 7  | 7 | 32
-Frontend |   | 35 | 10 |   | 5  |   |  
+DevOps | 45 |   |   |   | 2  |   |  
+Backend |   |   |   |   | 15  | 30 | 60
+Frontend |   | 60 | 45 |  2 | 30  |   |  
 
 
 
