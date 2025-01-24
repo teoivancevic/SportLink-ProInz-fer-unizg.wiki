@@ -21,4 +21,10 @@ Rev. | Opis promjene/dodatka| Autori | Datum
 1.9 | Dodani dijagrami stanja i razmještaja | R.Jakaša | 24.1.2025.
 2.0 | Dodane upute za puštanje u pogon | T.Ivančević | 24.1.2025.
 2.1 | Napisano poglavlje "Zaključak i budući rad" | V.Anić | 24.1.2025.
-2.2 | Lektoriranje cijele dokumentacije | F.Horvat | 24.1.2025. 
+2.2 | Nadopunjen dnevnik sastanaka | L.Cvitanović | 24.1.2025.
+2.3 | Dodani grafovi u potpoglavlju "Dijagram pregleda promjena" | F.Horvat | 24.1.2025.
+2.4 | Nadopunjena tablica aktivnosti i dodano potpoglavlje "Ključni izazovi i rješenja" | V.Anić | 24.1.2025.
+2.5 | Dodan dijagram komponenti i opis | R.Jakaša | 24.1.2025.
+2.6 | Nadopunjena literatura | F.Horvat | 24.1.2025.
+2.7 | Lektoriranje cijele dokumentacije | F.Horvat | 24.1.2025. 
+2.8 | Završne izmjene i dodaci | F.Horvat | 24.1.2025. 
