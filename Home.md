@@ -20,7 +20,7 @@
 
 
 * Tehnologije i Alati
-> - Frontend: React.js, Vite, TypeScript, Mantine UI component library
+> - Frontend: Next.js, React, TypeScript, Tailwind
 > - Backend: .NET, Entity Framework
 > - Dizajn: Figma, Pretine 7 (Mantine UI design base)
 > - DB: PostgreSQL
