@@ -72,4 +72,39 @@ Frontend |   | 35 | 10 |   | 5  |   |  
 
 
 # Dijagram pregleda promjena
+<p align='center'> 
+<img height = 350 src='https://github.com/user-attachments/assets/7e037178-ac25-4fc8-af28-949a1e5e89dc'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/7167935e-0b98-4ed3-9eb2-67aa3d028cee'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/e3e3a317-8d42-4b24-b3ad-61ea04d5044b'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/02e586ca-85aa-444f-ac75-0e0083dfdf1b'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/2066ac61-9ffe-40ad-a470-884b0a7e3d03'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/d44d4c9a-f07b-4ff1-8bed-e80bc46c2100'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/f76a9205-5e30-48ed-a342-7f3b204eaa15'>
+</p>
+
+<p align='center'> 
+<img width = 800 src='https://github.com/user-attachments/assets/293eeb6c-41c2-4de8-a1da-eaedf47e7b15'>
+</p>
+
+
+
+
 # Ključni izazovi i rješenja
