@@ -20,7 +20,7 @@
 
 
 * Tehnologije i Alati
-> - Frontend: Next.js, React, TypeScript, Tailwind
+> - Frontend: Next.js, React, TypeScript, Tailwind, shadcn
 > - Backend: .NET, Entity Framework
 > - Dizajn: Figma, Pretine 7 (Mantine UI design base)
 > - DB: PostgreSQL
