@@ -22,9 +22,9 @@
 * Tehnologije i Alati
 > - Frontend: Next.js, React, TypeScript, Tailwind, shadcn
 > - Backend: .NET, Entity Framework
-> - Dizajn: Figma, Pretine 7 (Mantine UI design base)
+> - Dizajn: Figma
 > - DB: PostgreSQL
-> - QA / test: Selenium, Postman
+> - QA / test: Selenium, InMemory DB
 > - DevOps: Azure, Docker
 
 
